@@ -117,7 +117,13 @@ def card(name, width, height, title, body):
         f'<path d="M{width} 0L{width - 90} 0M{width} 0L{width - 70} 50M{width} 0L{width} 80'
         f'M{width - 60} 0Q{width - 40} 20 {width - 47} 33Q{width - 20} 32 {width} 54" '
         f'fill="none" stroke="{WHITE}" stroke-opacity=".18"/>'
-        + text(24, 36, title, 18, ACC, 700) + body + "</svg>"
+        + text(24, 36, title, 18, ACC, 700) + body
+        # looping motion: a light runs round the border and the web corner pulses
+        + f'<rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="12" fill="none" stroke="{WHITE}" '
+          f'stroke-width="2" pathLength="1000" stroke-dasharray="90 910">'
+          f'<animate attributeName="stroke-dashoffset" values="1000;0" dur="6s" repeatCount="indefinite"/></rect>'
+        + f'<circle cx="{width - 24}" cy="28" r="5" fill="{ACC}"><animate attributeName="r" values="3;8;3" '
+          f'dur="2s" repeatCount="indefinite"/></circle>' + "</svg>"
     )
     with open(os.path.join(OUT, name), "w", encoding="utf-8") as handle:
         handle.write(svg)
@@ -141,7 +147,8 @@ def render(data):
         body += f'<rect x="140" y="{y - 5}" width="190" height="8" rx="4" fill="#1C1C1C"/>'
         body += (f'<rect x="140" y="{y - 5}" width="{max(share * 190, 3):.1f}" height="8" rx="4" '
                  f'fill="{colors[i]}"><animate attributeName="width" from="0" '
-                 f'to="{max(share * 190, 3):.1f}" dur="1.2s"/></rect>')
+                 f'to="{max(share * 190, 3):.1f}" dur="1.2s"/>'
+                 f'<animate attributeName="opacity" values="1;.45;1" dur="2.4s" begin="{i * .3}s" repeatCount="indefinite"/></rect>')
         body += text(396, y + 4, f"{share:.1%}", 12, GREY, 400, "end")
     card("languages.svg", 420, 200, "Top Languages", body)
 
@@ -166,7 +173,7 @@ def render(data):
     body += f'<polygon points="40,180 {line} {points[-1][0]:.1f},180" fill="{PRI}" fill-opacity=".3"/>'
     body += (f'<polyline points="{line}" fill="none" stroke="{ACC}" stroke-width="3" '
              f'stroke-linejoin="round" stroke-dasharray="4000" stroke-dashoffset="0">'
-             f'<animate attributeName="stroke-dashoffset" from="4000" to="0" dur="4s"/></polyline>')
+             f'<animate attributeName="stroke-dashoffset" values="4000;0;0" keyTimes="0;.6;1" dur="8s" repeatCount="indefinite"/></polyline>')
     body += "".join(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3" fill="{WHITE}"/>' for x, y in points)
     body += text(30, 69, peak, 11, GREY, 400, "end") + text(30, 184, 0, 11, GREY, 400, "end")
     body += text(40, 202, recent[0][0].strftime("%d %b"), 11, GREY)

@@ -9,7 +9,8 @@ AshwinPonnusamy/
 ├── README.md
 ├── SETUP.md                  (optional to upload)
 ├── assets/
-│   ├── header.svg
+│   ├── header.svg, about.svg, tech.svg, learning.svg
+│   ├── title-*.svg, project-*.svg, philosophy.svg, connect.svg
 │   ├── typing.svg
 │   ├── divider.svg
 │   └── footer.svg
@@ -56,6 +57,7 @@ It then runs every 12 hours. GitHub may start scheduled runs late.
 | :-- | :-- |
 | Header | SVG (SMIL) animation: the ooze paths morph, the spider bobs, the red aura pulses and a gradient sweeps under your name. |
 | Typing text | Each phrase is revealed by a clipping rectangle that widens and narrows, with a cursor moving in step. 16 second loop. |
+| Section titles, code editor, tech tiles, project, learning, quote and button panels | Looping SVG animation: typing, floating, rotating, running border lights. |
 | Divider and footer | A dot travels along the thread. The footer ooze morphs. |
 | Language bars and activity line | Bars grow and the line draws itself once when the image loads. |
 | Streak ring | A dashed circle rotates. |
@@ -78,7 +80,7 @@ Cards use what the workflow's built-in token can read: public, non-fork reposito
 | Scheduled runs stopped | GitHub disables schedules in public repositories after 60 days without activity. Re-enable it in the Actions tab. |
 | `GraphQL error` in the log | Usually temporary or a rate limit. Re-run later. |
 | Header or typing missing | Check that `assets/` was uploaded with the same file names. |
-| Icons, view counter or GitHub badge missing | These come from skillicons.dev, komarev.com and img.shields.io. If one is down, the rest of the page still works. |
+| View counter missing | It comes from komarev.com. If one is down, the rest of the page still works. |
 
 ## Why no public stats services
 

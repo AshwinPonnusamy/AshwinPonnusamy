@@ -12,54 +12,23 @@
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## 🕷️ About Me
-
-I build web applications end to end: interfaces in React, APIs in Node.js and Express, and data in MySQL and MongoDB.
-
-```javascript
-const symbiote = {
-  host: "Ashwin Ponnusamy",
-  role: "Full Stack Developer",
-  location: "India",
-
-  frontend: ["HTML", "CSS", "JavaScript", "React.js", "Redux", "Material UI"],
-  backend:  ["Node.js", "Express.js"],
-  database: ["MySQL", "MongoDB"],
-  tools:    ["Git", "GitHub", "VS Code"],
-
-  motto() {
-    return "Code. Create. Conquer.";
-  },
-};
-```
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-## ⚡ Tech Arsenal
+<img src="assets/title-about.svg" width="100%" alt="About Me" />
 
 <div align="center">
-
-### Frontend
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,redux,materialui&theme=dark&perline=6" alt="HTML, CSS, JavaScript, React, Redux and Material UI" />
-
-### Backend
-
-<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Node.js and Express.js" />
-
-### Database
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" alt="MySQL and MongoDB" />
-
-### Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub and VS Code" />
-
+<img src="assets/about.svg" width="90%" alt="Ashwin Ponnusamy, Full Stack Developer from India, working with React, Redux, Node.js, Express, MySQL and MongoDB" />
 </div>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## 📊 Web Analytics
+<img src="assets/title-tech.svg" width="100%" alt="Tech Arsenal" />
+
+<div align="center">
+<img src="assets/tech.svg" width="90%" alt="HTML, CSS, JavaScript, React, Redux, Material UI, Node.js, Express, MySQL, MongoDB, Git, GitHub and VS Code" />
+</div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<img src="assets/title-stats.svg" width="100%" alt="Web Analytics" />
 
 <div align="center">
 
@@ -72,7 +41,7 @@ const symbiote = {
 
 </div>
 
-## 🐍 Symbiote on the Hunt
+<img src="assets/title-snake.svg" width="100%" alt="Symbiote on the Hunt" />
 
 <div align="center">
 <picture>
@@ -84,40 +53,40 @@ const symbiote = {
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## 🕸️ Featured Projects
+<img src="assets/title-projects.svg" width="100%" alt="Featured Projects" />
 
-<!-- Replace each row with a real project and its repository link -->
-
-| Project | What it does | Stack | Status |
-| :-- | :-- | :-- | :-- |
-| 🕷️ **Project One** | _Description coming soon_ | React, Node.js | Placeholder |
-| 🕷️ **Project Two** | _Description coming soon_ | Express, MongoDB | Placeholder |
-| 🕷️ **Project Three** | _Description coming soon_ | React, MySQL | Placeholder |
-
-## 🧬 Currently Learning
-
-<!-- Edit these so they match what you are really studying -->
-
-- 🔴 _Add your first topic_
-- 🔴 _Add your second topic_
-- 🔴 _Add your third topic_
-
-## 🖤 Developer Philosophy
-
-> **Adapt like a symbiote. Build like every thread has to hold.**
->
-> Keep the interface simple, the logic readable and the data safe. Ship, learn, improve.
-
-## 📡 Connect With Me
-
+<!-- Placeholders: wrap each image in a link to the real repository once ready -->
 <div align="center">
-
-<a href="https://github.com/AshwinPonnusamy">
-  <img src="https://img.shields.io/badge/GitHub-AshwinPonnusamy-990000?style=for-the-badge&logo=github&logoColor=white&labelColor=050505" alt="Ashwin Ponnusamy on GitHub" />
-</a>
-
+<img src="assets/project-1.svg" width="32%" alt="Project One, placeholder" />
+<img src="assets/project-2.svg" width="32%" alt="Project Two, placeholder" />
+<img src="assets/project-3.svg" width="32%" alt="Project Three, placeholder" />
 </div>
 
-<!-- To add LinkedIn, email or a portfolio, copy the <a> block above and use your own real URL -->
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<img src="assets/title-learning.svg" width="100%" alt="Currently Learning" />
+
+<!-- Edit the three topics inside assets/learning.svg -->
+<div align="center">
+<img src="assets/learning.svg" width="90%" alt="Currently learning: topics to be added" />
+</div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<img src="assets/title-philosophy.svg" width="100%" alt="Developer Philosophy" />
+
+<div align="center">
+<img src="assets/philosophy.svg" width="90%" alt="Adapt like a symbiote. Build like every thread has to hold." />
+</div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<img src="assets/title-connect.svg" width="100%" alt="Connect With Me" />
+
+<div align="center">
+<a href="https://github.com/AshwinPonnusamy">
+  <img src="assets/connect.svg" width="380" alt="Ashwin Ponnusamy on GitHub" />
+</a>
+</div>
 
 <img src="assets/footer.svg" width="100%" alt="We are code. Thanks for dropping into the web." />
