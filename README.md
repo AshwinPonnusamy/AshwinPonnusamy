@@ -1,90 +1,123 @@
-&#x20;\<div align="center">
+<div align="center">
 
-\<!-- SYMBIOTE SPIDER-MAN PROFILE -->
+<img src="assets/header.svg" width="100%" alt="Ashwin Ponnusamy, Full Stack Developer from India, on a symbiote themed banner" />
 
-<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:300000,100:990000&height=220&section=header&text=ASHWIN%20PONNUSAMY&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=WITH%20GREAT%20CODE%20COMES%20GREAT%20RESPONSIBILITY&descAlignY=58&descSize=12&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:050505,50:300000,100:990000\&height=220\&section=header\&text=ASHWIN%20PONNUSAMY\&fontSize=38\&fontColor=ffffff\&fontAlignY=38\&desc=WITH%20GREAT%20CODE%20COMES%20GREAT%20RESPONSIBILITY\&descAlignY=58\&descSize=12\&animation=fadeIn)" width="100%"/>
+<img src="assets/typing.svg" width="80%" alt="Symbiote Developer, Full Stack Developer, React Developer, Code. Create. Conquer." />
 
-<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&pause=1000&color=E50914&center=true&vCenter=true&width=650&lines=I+AM+THE+SYMBIOTE+DEVELOPER;React+%7C+JavaScript+%7C+Full+Stack;Building+powerful+digital+experiences;Code.+Create.+Conquer](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=700\&size=21\&pause=1000\&color=E50914\&center=true\&vCenter=true\&width=650\&lines=I+AM+THE+SYMBIOTE+DEVELOPER;React+%7C+JavaScript+%7C+Full+Stack;Building+powerful+digital+experiences;Code.+Create.+Conquer)." alt="Typing SVG"/>
+<br />
 
-<br/>
-
-<img src="[https://img.shields.io/badge/STATUS-ONLINE-990000?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/STATUS-ONLINE-990000?style=for-the-badge\&logo=github\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/THEME-SYMBIOTE-111111?style=for-the-badge&logo=spider-man&logoColor=white](https://img.shields.io/badge/THEME-SYMBIOTE-111111?style=for-the-badge\&logo=spider-man\&logoColor=white)"/>
+<img src="https://komarev.com/ghpvc/?username=AshwinPonnusamy&label=PROFILE%20VIEWS&color=990000&style=for-the-badge" alt="Profile view count" />
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## 🕷️ WHO AM I?
+## 🕷️ About Me
+
+I build web applications end to end: interfaces in React, APIs in Node.js and Express, and data in MySQL and MongoDB.
 
 ```javascript
-const ashwin = {
-    name: "Ashwin Ponnusamy",
-    alias: "Symbiote Developer",
-    role: "Full Stack Developer",
-    location: "India 🇮🇳",
+const symbiote = {
+  host: "Ashwin Ponnusamy",
+  role: "Full Stack Developer",
+  location: "India",
 
-    frontend: ["React.js", "JavaScript", "HTML", "CSS", "MUI"],
-    backend: ["Node.js", "Express.js"],
-    database: ["MySQL", "MongoDB"],
-    tools: ["Git", "GitHub", "VS Code"],
+  frontend: ["HTML", "CSS", "JavaScript", "React.js", "Redux", "Material UI"],
+  backend:  ["Node.js", "Express.js"],
+  database: ["MySQL", "MongoDB"],
+  tools:    ["Git", "GitHub", "VS Code"],
 
-    mindset: "Learn. Build. Improve. Repeat.",
-    motto: "With great code comes great responsibility."
+  motto() {
+    return "Code. Create. Conquer.";
+  },
 };
 ```
 
-## ⚡ TECH ARSENAL
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## ⚡ Tech Arsenal
 
 <div align="center">
 
-<img src="[https://skillicons.dev/icons?i=html,css,js,react,redux,materialui,nodejs,express,mysql,mongodb,git,github,vscode&theme=dark&perline=7](https://skillicons.dev/icons?i=html,css,js,react,redux,materialui,nodejs,express,mysql,mongodb,git,github,vscode\&theme=dark\&perline=7)"/>
+### Frontend
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,redux,materialui&theme=dark&perline=6" alt="HTML, CSS, JavaScript, React, Redux and Material UI" />
+
+### Backend
+
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Node.js and Express.js" />
+
+### Database
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" alt="MySQL and MongoDB" />
+
+### Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub and VS Code" />
 
 </div>
 
-## 🕸️ GITHUB STATISTICS
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## 📊 Web Analytics
 
 <div align="center">
 
-<img height="180" src="[https://github-readme-stats.vercel.app/api?username=AshwinPonnusamy&show_icons=true&theme=dark&bg_color=050505&title_color=E50914&icon_color=E50914&text_color=FFFFFF&border_color=990000&hide_border=false&count_private=true](https://github-readme-stats.vercel.app/api?username=AshwinPonnusamy\&show_icons=true\&theme=dark\&bg_color=050505\&title_color=E50914\&icon_color=E50914\&text_color=FFFFFF\&border_color=990000\&hide_border=false\&count_private=true)"/>
+<img src="https://raw.githubusercontent.com/AshwinPonnusamy/AshwinPonnusamy/output/stats.svg" width="49%" alt="GitHub statistics for Ashwin Ponnusamy" />
+<img src="https://raw.githubusercontent.com/AshwinPonnusamy/AshwinPonnusamy/output/languages.svg" width="49%" alt="Most used programming languages" />
 
-<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=AshwinPonnusamy&layout=compact&theme=dark&bg_color=050505&title_color=E50914&text_color=FFFFFF&border_color=990000](https://github-readme-stats.vercel.app/api/top-langs/?username=AshwinPonnusamy\&layout=compact\&theme=dark\&bg_color=050505\&title_color=E50914\&text_color=FFFFFF\&border_color=990000)"/>
+<img src="https://raw.githubusercontent.com/AshwinPonnusamy/AshwinPonnusamy/output/streak.svg" width="99%" alt="Total contributions, current streak and longest streak" />
 
-<br/>
-
-<img src="[https://streak-stats.demolab.com?user=AshwinPonnusamy&theme=dark&background=050505&ring=E50914&fire=FF0000&currStreakLabel=E50914&sideLabels=FFFFFF&border=990000](https://streak-stats.demolab.com?user=AshwinPonnusamy\&theme=dark\&background=050505\&ring=E50914\&fire=FF0000\&currStreakLabel=E50914\&sideLabels=FFFFFF\&border=990000)" width="70%"/>
+<img src="https://raw.githubusercontent.com/AshwinPonnusamy/AshwinPonnusamy/output/activity.svg" width="99%" alt="Contribution activity over the last 31 days" />
 
 </div>
 
-## 🐍 SYMBIOTE CONSUMES CONTRIBUTIONS
+## 🐍 Symbiote on the Hunt
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AshwinPonnusamy/AshwinPonnusamy/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AshwinPonnusamy/AshwinPonnusamy/output/github-snake.svg" />
+  <img src="https://raw.githubusercontent.com/AshwinPonnusamy/AshwinPonnusamy/output/github-snake-dark.svg" width="100%" alt="Animated snake eating the contribution graph" />
+</picture>
+</div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## 🕸️ Featured Projects
+
+<!-- Replace each row with a real project and its repository link -->
+
+| Project | What it does | Stack | Status |
+| :-- | :-- | :-- | :-- |
+| 🕷️ **Project One** | _Description coming soon_ | React, Node.js | Placeholder |
+| 🕷️ **Project Two** | _Description coming soon_ | Express, MongoDB | Placeholder |
+| 🕷️ **Project Three** | _Description coming soon_ | React, MySQL | Placeholder |
+
+## 🧬 Currently Learning
+
+<!-- Edit these so they match what you are really studying -->
+
+- 🔴 _Add your first topic_
+- 🔴 _Add your second topic_
+- 🔴 _Add your third topic_
+
+## 🖤 Developer Philosophy
+
+> **Adapt like a symbiote. Build like every thread has to hold.**
+>
+> Keep the interface simple, the logic readable and the data safe. Ship, learn, improve.
+
+## 📡 Connect With Me
 
 <div align="center">
 
-<img src="[https://raw.githubusercontent.com/AshwinPonnusamy/AshwinPonnusamy/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/AshwinPonnusamy/AshwinPonnusamy/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Animated GitHub contribution snake"/>
+<a href="https://github.com/AshwinPonnusamy">
+  <img src="https://img.shields.io/badge/GitHub-AshwinPonnusamy-990000?style=for-the-badge&logo=github&logoColor=white&labelColor=050505" alt="Ashwin Ponnusamy on GitHub" />
+</a>
 
 </div>
 
-## 🕷️ CONNECT WITH ME
+<!-- To add LinkedIn, email or a portfolio, copy the <a> block above and use your own real URL -->
 
-<div align="center">
-
-<a href="[https://github.com/AshwinPonnusamy](https://github.com/AshwinPonnusamy)"> \<img src="[https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-000000?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
-
-<!-- Add your actual social profile URLs below -->
-
-<a href="[https://www.linkedin.com/](https://www.linkedin.com/)"> \<img src="[https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=E50914](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge\&logo=linkedin\&logoColor=E50914)"/> \</a>
-
-</div>
-
----
-
-<div align="center">
-
-### 🖤 THE SYMBIOTE NEVER STOPS EVOLVING.
-
-<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:990000,50:300000,100:050505&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:990000,50:300000,100:050505\&height=120\&section=footer)"/>
-
-**Thanks for visiting my universe.**
-
-<img src="[https://komarev.com/ghpvc/?username=AshwinPonnusamy&label=PROFILE+VIEWS&color=990000&style=for-the-badge](https://komarev.com/ghpvc/?username=AshwinPonnusamy\&label=PROFILE+VIEWS\&color=990000\&style=for-the-badge)"/>
-
-</div>
+<img src="assets/footer.svg" width="100%" alt="We are code. Thanks for dropping into the web." />
